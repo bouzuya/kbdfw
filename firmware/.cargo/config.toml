@@ -1,0 +1,9 @@
+[build]
+target = "avr-none"
+rustflags = ["-C", "target-cpu=atmega32u4"]
+
+[target.avr-none]
+runner = "./flash.sh"
+
+[unstable]
+build-std = ["core"]

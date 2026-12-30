@@ -7,3 +7,6 @@ echo 'eval "$(direnv hook bash)"' >> ~/.bashrc
 rustup component add --toolchain nightly rustfmt
 rustup component add llvm-tools-preview
 cargo install cargo-llvm-cov
+
+sudo apt-get update
+sudo apt-get install -y gcc-avr avr-libc avrdude

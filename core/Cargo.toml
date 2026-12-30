@@ -1,0 +1,8 @@
+[package]
+name = "kbdfw-core"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[lints.clippy]
+single_match = "allow"
